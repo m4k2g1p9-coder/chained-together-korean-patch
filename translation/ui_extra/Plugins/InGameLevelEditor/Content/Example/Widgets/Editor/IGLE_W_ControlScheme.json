@@ -1,0 +1,3 @@
+{
+  "::588E51AC43CDEDF9335CD590DC3401DF": "[RightMouseButton] - 이동 모드\n[WASD] - 이동\n[Mouse] - 시점 조작\n\n[LeftMouseButton] - 선택\n[CTRL + Click] - 다중 선택\n\n[W] - 이동 기즈모\n[E] - 회전 기즈모\n[R] - 크기 조절 기즈모\n[Hold SHIFT + Gizmo Use] - 기즈모 스냅 해제\n[F] - 선택 항목에 초점 맞추기\n[Mouse Wheel] - 카메라 속도 조절\n\n[CTRL + D] - 복제\n[CTRL + Z] - 실행 취소\n[CTRL + Y] - 다시 실행\n[CTRL + S] - 저장\n[CTRL + G] - 그룹화\n[ALT + G] - 그룹 해제"
+}

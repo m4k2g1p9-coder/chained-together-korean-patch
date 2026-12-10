@@ -1,0 +1,11 @@
+{
+  "Tooltip_StringTable::incaseofsignificantfallteleport": "크게 추락하면 지금까지 도달한 가장 높은 지점으로 순간이동합니다.",
+  "Tooltip_StringTable::teleporttotheplacewhereyoustoppedduring": "이전 게임에서 멈췄던 위치로 순간이동합니다.",
+  "Tooltip_StringTable::ifyourcharacterisstucksomewhere": "캐릭터가 끼어서 움직일 수 없을 때 가장 가까운 안전 지점으로 순간이동합니다.",
+  "Tooltip_StringTable::beginnermode": "추락하기 전에 도달한 가장 높은 지점으로 순간이동할 수 있습니다. 이 모드에서는 리더보드 순위에 반영되지 않습니다.",
+  "Tooltip_StringTable::lavamode": "용암 모드에서는 끊임없이 차오르는 용암을 피해\n 장애물과 발판을 빠르게 타고 올라가야 합니다. \n이 모드에서는 저장을 지원하지 않습니다.",
+  "Tooltip_StringTable::normalmode": "일반 모드에서는 맵의 꼭대기까지 도달해야 합니다. 발판을 놓치면 추락하며 처음부터 다시 시작해야 합니다. 최종 소요 시간은 리더보드에 반영됩니다.",
+  "Tooltip_StringTable::openedchain": "한쪽 끝이 열린 사슬로 캐릭터를 줄지어 연결해 선두 플레이어가 더 자유롭게 움직일 수 있습니다. 빠르고 명확한 판단이 필요한 상황에 적합할 수 있습니다.",
+  "Tooltip_StringTable::closedchain": "사슬을 닫아 캐릭터를 고리 모양으로 연결하면 모두가 고르게 협력할 수 있습니다. 긴밀하고 균형 잡힌 협력이 필요한 도전 과제에 적합합니다.",
+  "Tooltip_StringTable::racemode": "레이스 모드에서는 상대를 앞질러 \n더 높은 곳에 도달해야 승리합니다.\n이 모드에서는 저장할 수 없습니다."
+}

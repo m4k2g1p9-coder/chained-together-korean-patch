@@ -1,0 +1,19 @@
+{
+  "::C904DE7E4F4EC80896E1C48BF15EB373": "다운로드 실패",
+  "::F9BF6C2A44F9BBD9366278A08C55A4AA": "창작마당 레벨이 포함된 세이브 파일은 불러올 수 없습니다.",
+  "::210B98F74ED60F23B4B6CAA76DC6FF63": "게임 설정",
+  "ChainedTogether/Plugins/V_SteamSessions/Content/Widgets/W_CreateSession.uexp#e138:0x9fbe": "개방형 사슬",
+  "ChainedTogether/Plugins/V_SteamSessions/Content/Widgets/W_CreateSession.uexp#e138:0x9fcf": "고리형 사슬",
+  "ChainedTogether/Plugins/V_SteamSessions/Content/Widgets/W_CreateSession.uexp#e138:0x9fe0": "개방형 사슬",
+  "ChainedTogether/Plugins/V_SteamSessions/Content/Widgets/W_CreateSession.uexp#e139:0xa001": "초보자 모드",
+  "ChainedTogether/Plugins/V_SteamSessions/Content/Widgets/W_CreateSession.uexp#e139:0xa013": "일반 모드",
+  "ChainedTogether/Plugins/V_SteamSessions/Content/Widgets/W_CreateSession.uexp#e139:0xa023": "용암 모드",
+  "ChainedTogether/Plugins/V_SteamSessions/Content/Widgets/W_CreateSession.uexp#e139:0xa031": "창작마당",
+  "ChainedTogether/Plugins/V_SteamSessions/Content/Widgets/W_CreateSession.uexp#e139:0xa03e": "레이스 모드",
+  "ChainedTogether/Plugins/V_SteamSessions/Content/Widgets/W_CreateSession.uexp#e139:0xa04c": "초보자 모드",
+  "ChainedTogether/Plugins/V_SteamSessions/Content/Widgets/W_CreateSession.uexp#e141:0xa0ae": "1인 플레이",
+  "ChainedTogether/Plugins/V_SteamSessions/Content/Widgets/W_CreateSession.uexp#e141:0xa0bb": "2인 플레이",
+  "ChainedTogether/Plugins/V_SteamSessions/Content/Widgets/W_CreateSession.uexp#e141:0xa0c9": "3인 플레이",
+  "ChainedTogether/Plugins/V_SteamSessions/Content/Widgets/W_CreateSession.uexp#e141:0xa0d7": "4인 플레이",
+  "ChainedTogether/Plugins/V_SteamSessions/Content/Widgets/W_CreateSession.uexp#e141:0xa0e5": "4인 플레이"
+}

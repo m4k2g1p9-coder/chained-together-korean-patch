@@ -1,0 +1,13 @@
+{
+  "ST_EndGameScreen::Game_Ended": "게임 종료",
+  "ST_EndGameScreen::vs": "VS",
+  "ST_EndGameScreen::Team_Blue": "블루 팀",
+  "ST_EndGameScreen::Team_Red": "레드 팀",
+  "ST_EndGameScreen::Height_Achieved": "도달 높이",
+  "ST_EndGameScreen::Players": "플레이어",
+  "ST_EndGameScreen::Team_Wins": "팀 {Team} 승리!",
+  "ST_EndGameScreen::Team_Tie": "무승부!",
+  "ST_EndGameScreen::Btn_Confirm": "확인",
+  "ST_EndGameScreen::Times_Up": "시간 종료!",
+  "ST_EndGameScreen::Player_Disconnected": "플레이어 연결 끊김!"
+}

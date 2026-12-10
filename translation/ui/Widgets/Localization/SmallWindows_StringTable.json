@@ -1,0 +1,17 @@
+{
+  "SmallWindows_StringTable::sha256_a175182298e8bdfed2f9c8eca3eeee68df694cb8e104a2195bbcb5334e16dd3e": "정말 종료하시겠습니까?",
+  "SmallWindows_StringTable::sha256_06000f1f7f4df87e3d3bb683215449abe2aacf7f23ac29a57df7a726db75519c": "저장 후 종료",
+  "SmallWindows_StringTable::sha256_5d97ac546856c0c87a06fbbfa57e3c5a775cf749aef02cbf65eebb4d830999ea": "비밀번호 입력",
+  "SmallWindows_StringTable::sha256_96e045335b3462fe51ef3019f5c2c2d480e0fe4c080ffa37d2af4ee6e0f7b284": "비밀번호를 입력하세요",
+  "SmallWindows_StringTable::Confirm": "확인",
+  "SmallWindows_StringTable::sha256_3a075e330ac14dc41c4bd18745d7c9a986e77e465b780e8c9297fc2518e784d6": "캐릭터 선택",
+  "SmallWindows_StringTable::Selecthair": "헤어스타일 선택",
+  "SmallWindows_StringTable::Selectnext": "다음",
+  "SmallWindows_StringTable::Selectoutfit": "의상 선택",
+  "SmallWindows_StringTable::Selectgender": "성별 선택",
+  "SmallWindows_StringTable::Selectback": "뒤로",
+  "SmallWindows_StringTable::Chainequip": "장착",
+  "SmallWindows_StringTable::Chainequipped": "장착 중",
+  "SmallWindows_StringTable::Chainlocked": "잠김",
+  "SmallWindows_StringTable::Chainpurchase": "Steam 상점"
+}

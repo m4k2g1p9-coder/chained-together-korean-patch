@@ -1,0 +1,12 @@
+{
+  "InputsStringTable::Jump": "점프",
+  "InputsStringTable::moveforward": "앞으로 이동",
+  "InputsStringTable::movebackward": "뒤로 이동",
+  "InputsStringTable::pull": "끌어당기기",
+  "InputsStringTable::moveleft": "왼쪽으로 이동",
+  "InputsStringTable::moveright": "오른쪽으로 이동",
+  "InputsStringTable::sprint": "질주",
+  "InputsStringTable::Chat": "채팅",
+  "InputsStringTable::use": "사용",
+  "InputsStringTable::Startcountdown": "카운트다운 시작"
+}

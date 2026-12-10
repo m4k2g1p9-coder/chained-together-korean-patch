@@ -1,0 +1,273 @@
+{
+  "format": "CTD1",
+  "pak": {
+    "size": 14214929,
+    "sha256": "4bb98008d42324b546f4e4ab90c12b4f940e74f3cb85909c7998f7f9f5065c21"
+  },
+  "files": {
+    "ChainedTogether/Content/Blueprint/Characters/CharacterData/DT_ChainCustomisation.uasset": {
+      "original": {
+        "size": 4859,
+        "sha256": "bcd02a6fbf26a4845d461d650cf84ed6cf5b02e218025363b3e7d3066a0a63e5"
+      },
+      "result": {
+        "size": 4859,
+        "sha256": "62ac52842767d3d63de2eddc459ef9b1e5eb24904f5acae023e63f2d26c073f5"
+      },
+      "delta": "01.ctd"
+    },
+    "ChainedTogether/Content/Blueprint/Characters/CharacterData/DT_ChainCustomisation.uexp": {
+      "original": {
+        "size": 399,
+        "sha256": "8d7d3652ef407fe34e73f739b00d5214c1cab644ff9070b4a2228dc3765b1e93"
+      },
+      "result": {
+        "size": 393,
+        "sha256": "0216ed944d8edfa101132a5bc3a92525d372949b2b547894ad7ced5ab5acacab"
+      },
+      "delta": "02.ctd"
+    },
+    "ChainedTogether/Content/Blueprint/Characters/CharacterData/DT_CharacterBody.uasset": {
+      "original": {
+        "size": 12474,
+        "sha256": "1caee55eb742b579d4396cb4eb923403db5fea46990f529fe75a8c4e672b1aa1"
+      },
+      "result": {
+        "size": 12474,
+        "sha256": "fa8625a1b2da1e79fc772298242a3a002174709e2837591bfb8921b09190bc7b"
+      },
+      "delta": "03.ctd"
+    },
+    "ChainedTogether/Content/Blueprint/Characters/CharacterData/DT_CharacterBody.uexp": {
+      "original": {
+        "size": 5364,
+        "sha256": "94613e8b4e212d111293c7240a398198b6c8afbcfbedf8e9b1afb243e2cf6602"
+      },
+      "result": {
+        "size": 5426,
+        "sha256": "cbd644ab6379522588cdf1b61a101026d84f0c0ecc814f51f07c234f9864beb9"
+      },
+      "delta": "04.ctd"
+    },
+    "ChainedTogether/Content/Blueprint/Characters/CharacterData/DT_CharacterHair.uasset": {
+      "original": {
+        "size": 7648,
+        "sha256": "0c368431d9a7d1403897559f1f948da72b813d293de809bb158e893276605d73"
+      },
+      "result": {
+        "size": 7648,
+        "sha256": "05c77552d26f4243205d5603e3abdb46a2b88eaba826a443169c613314a5c395"
+      },
+      "delta": "05.ctd"
+    },
+    "ChainedTogether/Content/Blueprint/Characters/CharacterData/DT_CharacterHair.uexp": {
+      "original": {
+        "size": 3010,
+        "sha256": "08e94838de4c2e4624c156b653ef58b4e6666c620607c115d8dcc10d313bc949"
+      },
+      "result": {
+        "size": 3060,
+        "sha256": "fbaae12a009c2a036f323238a7f6cb9e0aaccf20e7a3c33521c18ca19c0bffde"
+      },
+      "delta": "06.ctd"
+    },
+    "ChainedTogether/Content/Blueprint/Characters/CharacterData/DT_CharacterHead.uasset": {
+      "original": {
+        "size": 8520,
+        "sha256": "85feae79b177d6ec45445f8fcff218131697d65bc8a14e22897e3d9dc270e1a1"
+      },
+      "result": {
+        "size": 8520,
+        "sha256": "8898eadecbea8117199e88ace5dad735e69b4589625bb6a947492279aeb8f24b"
+      },
+      "delta": "07.ctd"
+    },
+    "ChainedTogether/Content/Blueprint/Characters/CharacterData/DT_CharacterHead.uexp": {
+      "original": {
+        "size": 2768,
+        "sha256": "cc3dc60db2d20851695dac1651742d2926801d65a543cf7933702937a7080c06"
+      },
+      "result": {
+        "size": 2775,
+        "sha256": "ac08715dbb6d4ce16157925ae84a42d7d5d145f560a6d7b6a941445e228a501c"
+      },
+      "delta": "08.ctd"
+    },
+    "ChainedTogether/Content/Localization/Game/en/Game.locres": {
+      "original": {
+        "size": 21086,
+        "sha256": "7825855ff9e0e49171664ca5a666dd288f9e90484062d517dd955e803671aee8"
+      },
+      "result": {
+        "size": 54330,
+        "sha256": "6ea64283c4fc64167503288d05b6ed2f12d653c950f76c0c0e1b9de17be9328a"
+      },
+      "delta": "09.ctd"
+    },
+    "ChainedTogether/Content/Widgets/Fonts/AGENCYB.ufont": {
+      "original": {
+        "size": 49624,
+        "sha256": "2d8367c5cca46dbde3dee122af1d75621e0a125a64d4615e07d26b8aec73e123"
+      },
+      "result": {
+        "size": 2672996,
+        "sha256": "4f44fdf6208c80fae0b1cca310dd1d265fb23d909a3acba0f27104c85166d0a1"
+      },
+      "delta": "10.ctd"
+    },
+    "ChainedTogether/Content/Widgets/Fonts/Bordonaro-Spur_Regular.ufont": {
+      "original": {
+        "size": 75620,
+        "sha256": "1974b2e30040e5b16514a75431bd01baec59d377fc9ad2f7b659663fe4cc8a72"
+      },
+      "result": {
+        "size": 2789576,
+        "sha256": "8efea8647a01036b44ca0f88e2b1502d5bab88dce58f25d1fa0c792359dc368b"
+      },
+      "delta": "11.ctd"
+    },
+    "ChainedTogether/Content/Widgets/Fonts/NotoSans-VariableFont_wdth_wght.ufont": {
+      "original": {
+        "size": 2490816,
+        "sha256": "74df1f61ab9d4bfaa961c65f8dc991deaae2885b0a6a6d6a60ed23980b3c8554"
+      },
+      "result": {
+        "size": 3085732,
+        "sha256": "50aa8d365de584803403262c3ca00a5e8f0915382c0baa3d97529ccd2e4c02c2"
+      },
+      "delta": "12.ctd"
+    },
+    "ChainedTogether/Content/Widgets/Localization/MainMenu_StringTable.uasset": {
+      "original": {
+        "size": 687,
+        "sha256": "e03d1cff96ce73429e25dcf5e23eda5ac2a882f926ae04f7b068bf34bc86eaa5"
+      },
+      "result": {
+        "size": 687,
+        "sha256": "6f3e3b1cc8bb05d2e6c988ffeb6950f39a598fde10b2b00cd0368091f8b1c54d"
+      },
+      "delta": "13.ctd"
+    },
+    "ChainedTogether/Content/Widgets/Localization/MainMenu_StringTable.uexp": {
+      "original": {
+        "size": 4543,
+        "sha256": "9b8d95246bc3e269c5bb58164e8ff3d7c2725365f9fca805f34306d7f447e016"
+      },
+      "result": {
+        "size": 4614,
+        "sha256": "83a4996aedcac9ca217c396dda02f1a720b44dadddaffde44eac7ac4483da279"
+      },
+      "delta": "14.ctd"
+    },
+    "ChainedTogether/Content/Widgets/Localization/Notif_StringTable.uasset": {
+      "original": {
+        "size": 678,
+        "sha256": "eae623bebd52e9d48ddfe09a6c609090f124cd6996611c41cb5dcef6f6dc4d00"
+      },
+      "result": {
+        "size": 678,
+        "sha256": "1ddf8e8672bc595f705d64049a645a1ba1dd06864374b2d1e11070d38030c912"
+      },
+      "delta": "15.ctd"
+    },
+    "ChainedTogether/Content/Widgets/Localization/Notif_StringTable.uexp": {
+      "original": {
+        "size": 1890,
+        "sha256": "5c1f0c5bb082298f75e16ceb102bde4d71a06fa2f5278da803250483a7c46205"
+      },
+      "result": {
+        "size": 1896,
+        "sha256": "e147bfb0bdcb185e215814b435bcb24c589ec314d8d97d1ac70fcdbe5d1b6f7a"
+      },
+      "delta": "16.ctd"
+    },
+    "ChainedTogether/Content/Widgets/Localization/SmallWindows_StringTable.uasset": {
+      "original": {
+        "size": 699,
+        "sha256": "69502506070e48efe5cfb2613b70c2e5d94223c5396f4f842a218b444953d6cc"
+      },
+      "result": {
+        "size": 699,
+        "sha256": "cc17dd49faa0a551c65eb67f97132afcb56dbdc9f8c23bf35059662c2b301ccc"
+      },
+      "delta": "17.ctd"
+    },
+    "ChainedTogether/Content/Widgets/Localization/SmallWindows_StringTable.uexp": {
+      "original": {
+        "size": 577,
+        "sha256": "fa97c36c09f227c3f9d6de29a7686427ca1e4c8dcb047fe323398b04a5445243"
+      },
+      "result": {
+        "size": 578,
+        "sha256": "d80fa43efe2e8c8036968a60cb2aa04ab16e42ee92aebf0edd9289e6eb556ed0"
+      },
+      "delta": "18.ctd"
+    },
+    "ChainedTogether/Content/Widgets/Localization/Tooltip_StringTable.uasset": {
+      "original": {
+        "size": 684,
+        "sha256": "8b574e58efc31a0cbcdb7b4d1e97316056c6883317f230b6c36ad782a5d91c3e"
+      },
+      "result": {
+        "size": 684,
+        "sha256": "a37880f1ed806a6b6a5c334fa1f59e3455ef0e67f5ef89449d56777f21dda408"
+      },
+      "delta": "19.ctd"
+    },
+    "ChainedTogether/Content/Widgets/Localization/Tooltip_StringTable.uexp": {
+      "original": {
+        "size": 1453,
+        "sha256": "0be672c5b13fd9264af6b2c73db38b9cf853a851834c60f6d76ae6d9059597b0"
+      },
+      "result": {
+        "size": 1441,
+        "sha256": "eb82ab0835da806aa6d40325b65598e23d9d9a48061a82a1248ad50e94195b0e"
+      },
+      "delta": "20.ctd"
+    },
+    "ChainedTogether/Content/Widgets/Locker/W_LockerMain.uasset": {
+      "original": {
+        "size": 55757,
+        "sha256": "c43d31bc0fc1db9f5454e6b8b62687d0439d711ccef5f9f6f4b451a4cff964dd"
+      },
+      "result": {
+        "size": 55757,
+        "sha256": "095ccebdcdd07f3ce4d469b5aab75c5b3bd4662bfc6833bf980f64c6c6c4a677"
+      },
+      "delta": "21.ctd"
+    },
+    "ChainedTogether/Content/Widgets/Locker/W_LockerMain.uexp": {
+      "original": {
+        "size": 45125,
+        "sha256": "32ea9d2d8918a315a26b5eb043beebb6cedc425a65a87b2bffdec273467ebb96"
+      },
+      "result": {
+        "size": 45126,
+        "sha256": "1a4c26b00cf1fd6691baedeb4e1ac6259a88b2e9f27ea0024a3a1202d89766ed"
+      },
+      "delta": "22.ctd"
+    },
+    "ChainedTogether/Plugins/V_WidgetEssentials/Content/Fonts/Lato-Bold.ufont": {
+      "original": {
+        "size": 73332,
+        "sha256": "d7f0b7f2570f2f28b504da1181b4d71b1420b10be2c4fd690927f1c8ee3b19c3"
+      },
+      "result": {
+        "size": 2734792,
+        "sha256": "299aec0ce9a5a1571daaafd72c6955d23e3f62e2be98154fbecd19f41b482dcb"
+      },
+      "delta": "23.ctd"
+    },
+    "ChainedTogether/Plugins/V_WidgetEssentials/Content/Fonts/Lato-Regular.ufont": {
+      "original": {
+        "size": 75152,
+        "sha256": "e82542aed8293f49fc83c4aaea566b1f6b4fc7a9ab5da11e6fb9bc0973b5324b"
+      },
+      "result": {
+        "size": 2716772,
+        "sha256": "4a7a55ae0f86a4f2f40c6758793aac60ab5c80551ca69adb39feff63772ed8f5"
+      },
+      "delta": "24.ctd"
+    }
+  }
+}

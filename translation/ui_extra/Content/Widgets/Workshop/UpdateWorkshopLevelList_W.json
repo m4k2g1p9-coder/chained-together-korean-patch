@@ -1,0 +1,16 @@
+{
+  "ChainedTogether/Content/Widgets/Workshop/UpdateWorkshopLevelList_W.uexp#e3:0x43": "공개",
+  "ChainedTogether/Content/Widgets/Workshop/UpdateWorkshopLevelList_W.uexp#e3:0x4e": "친구만",
+  "ChainedTogether/Content/Widgets/Workshop/UpdateWorkshopLevelList_W.uexp#e3:0x5f": "비공개",
+  "ChainedTogether/Content/Widgets/Workshop/UpdateWorkshopLevelList_W.uexp#e3:0x6b": "공개",
+  "::A9DC671C4EF3275385B90BACE29A4D6F": "변경 사항*",
+  "::199ADD8D4304712E529F8699D0302A97": "설명",
+  "::AA1F2DEC493274F21DE7F587AF724ED2": "아이템 이름",
+  "::9168E62E4933EC98B0D429984515190B": "미리보기 파일 링크",
+  "::A99BA0714491989F80E3B684DAE66D59": "태그1,태그2...",
+  "::0665D8E14E9F6E2C4CBA23AC403A72C9": "업데이트할 레벨 선택",
+  "::A5C2DD424EE56934EDAF82BB83CE8D5D": "(필수 입력 항목)",
+  "::818570764845A0F6911D2DBDB5A43451": "변경하지 않을 항목은 비워 두세요. \n기존 값이 유지됩니다.",
+  "::611DCA3E423E608560D58D90FD97D518": "업데이트할 아이템의 업데이트 버튼을 클릭해 주세요",
+  "::84714BAD426703113F483BB4D61FBC3D": "JPG, PNG 또는 GIF 파일의 전체 링크 입력 (128x128)"
+}
